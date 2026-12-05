@@ -133,3 +133,7 @@ nav:
   - Decisions:
     - "ADR 0001: Laya versus Luna": adr/0001-laya-vs-luna.md
     - "ADR 0002: Selectable classifier CLI": adr/0002-selectable-classifier-cli.md
+
+# Page views, counted without cookies on the author's server (see assets/hit.js).
+extra_javascript:
+  - assets/hit.js
